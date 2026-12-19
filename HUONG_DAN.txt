@@ -1,0 +1,48 @@
+﻿SẮC MÀU CƠ TU – KHE TRE, LONG QUẢNG, NAM ĐÔNG
+
+1. BẢN HTML ĐỘC LẬP
+Tệp HTML tải riêng dùng để mở trực tiếp trên máy tính, điện thoại hoặc iPad.
+Tệp đã nhúng đủ 28 hình ảnh, hai video và phông tiếng Việt.
+Video YouTube, nguồn tham khảo và đăng nhập email cần Internet.
+
+2. CẬP NHẬT WEBSITE TRÊN GITHUB / VERCEL
+Giải nén gói ZIP. Tại thư mục gốc của kho mã cần có:
+- index.html
+- assets/ (toàn bộ ảnh, video, phông chữ)
+- vercel.json
+- cotu-config.json và các tệp hướng dẫn, giấy phép.
+
+QUAN TRỌNG: Không tải riêng index.html trong ZIP vì ảnh nằm trong assets/.
+Không tải nguyên tệp ZIP vào kho mã. Không dùng bản HTML nhúng toàn bộ dữ liệu
+để tải qua giao diện GitHub vì tệp HTML độc lập lớn hơn giới hạn 25 MiB/tệp.
+
+Nếu dùng GitHub trên trình duyệt:
+- Mở kho mã, chọn Add file > Upload files.
+- Mở thư mục vừa giải nén trong File Explorer của Windows.
+- Chọn thư mục assets cùng các tệp ở trên, kéo vào vùng tải của GitHub.
+- Chờ tải hết, kiểm tra có các đường dẫn assets/..., rồi Commit changes.
+- Chờ dự án Vercel triển khai lại từ kho mã đã kết nối.
+
+Giữ assets/ cùng cấp với index.html, giữ đúng tên tệp và chữ hoa/thường.
+Trong Vercel: Framework Preset = Other; không cần lệnh build;
+Output Directory = dấu chấm (.) hoặc mặc định thư mục gốc của dự án tĩnh.
+Bản cập nhật này chưa được tự động đưa lên website Vercel của thầy.
+
+3. NỘI DUNG MỚI
+- Thêm tám ảnh đúng chủ đề; tổng cộng 28 ảnh trong thư viện.
+- Thêm phần quê hương: ba lời dẫn Khe Tre, Long Quảng, Nam Đông và ba bài đọc sâu.
+- Thêm hai bài về chợ phiên và truyền nghề; mở rộng ẩm thực, nghề thủ công, bảo tồn.
+- Ảnh Chợ phiên Nam Đông được ghi rõ năm 2023; poster được ghi là minh họa.
+- Menu chữ đậm, khung nổi, bóng đổ; viền thổ cẩm rõ nét hơn.
+- Giữ video xem trong trang, góc học tập, sổ tay và các hoạt động tương tác.
+- Giữ nguyên GVHD, nhóm học sinh và việc bỏ liên kết Facebook ở chân trang.
+
+4. QUẢN TRỊ
+Giữ chức năng quản trị từ phiên bản trước. Nếu đã cấu hình dịch vụ đăng nhập,
+hãy giữ cotu-config.json đang dùng khi cập nhật. Bản thiết kế không tự tạo
+dịch vụ xác thực, gửi email hoặc kích hoạt tài khoản quản trị.
+
+5. GHI CÔNG
+GVHD: Thầy Đinh Như Huy - Nhóm thực hiện ý tưởng: Trần Thị Gau – Trần Công Đoàn
+Lớp 10/8 · Cơ sở 7 – Điểm trường Trịnh Công Sơn
+Trung tâm GDNN–GDTX Khu vực 3, thành phố Huế
